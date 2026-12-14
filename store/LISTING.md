@@ -64,7 +64,7 @@ device and never collected or transmitted. Then certify:
 - I do not use or transfer user data for purposes unrelated to the single purpose: yes
 - I do not use or transfer user data to determine creditworthiness: yes
 
-**Privacy policy URL:** a public link to PRIVACY.md (see the repo README).
+**Privacy policy URL:** https://github.com/so-spoked/chrome-dictation/blob/main/PRIVACY.md
 
 ## Distribution tab
 
