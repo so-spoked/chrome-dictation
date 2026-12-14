@@ -1,0 +1,23 @@
+{
+  "manifest_version": 3,
+  "name": "Whisper Dictation",
+  "version": "0.1.0",
+  "description": "Private dictation into any text box. Whisper runs on this computer; your voice never leaves it.",
+  "permissions": ["offscreen", "scripting", "storage", "activeTab"],
+  "host_permissions": ["<all_urls>"],
+  "background": { "service_worker": "background.js", "type": "module" },
+  "commands": {
+    "toggle-dictation": {
+      "suggested_key": { "default": "Alt+Shift+D" },
+      "description": "Start or stop dictation"
+    }
+  },
+  "action": { "default_title": "Whisper Dictation (Alt+Shift+D)", "default_icon": "icons/icon48.png" },
+  "icons": { "16": "icons/icon16.png", "48": "icons/icon48.png", "128": "icons/icon128.png" },
+  "options_page": "setup.html",
+  "content_security_policy": {
+    "extension_pages": "script-src 'self' 'wasm-unsafe-eval'; object-src 'self'"
+  },
+  "cross_origin_embedder_policy": { "value": "require-corp" },
+  "cross_origin_opener_policy": { "value": "same-origin" }
+}
