@@ -9,8 +9,10 @@ machine and there is no account, key or cost.
 
 ## Install on a station computer
 
-1. Copy `whisper-dictation.zip` to the computer and unzip it into a folder that will
-   stay put (for example `C:\Tools\whisper-dictation`). Chrome loads it from there.
+1. Download `whisper-dictation.zip` from the
+   [latest release](https://github.com/so-spoked/chrome-dictation/releases/latest) and unzip
+   it into a folder that will stay put (for example `C:\Tools\whisper-dictation`). Chrome
+   loads it from there.
 2. Open `chrome://extensions`, turn on **Developer mode** (top right), click
    **Load unpacked** and pick that folder.
 3. A setup tab opens. Click **Allow microphone** and choose Allow.
